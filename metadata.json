@@ -1,0 +1,6 @@
+{
+  "name": "Boutique-Kanzlei Landingpage",
+  "description": "Eine hochmoderne und edle Website für eine Kanzlei mit responsivem Split-Layout im Premium-Stil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
